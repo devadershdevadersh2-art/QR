@@ -1,0 +1,23 @@
+{
+  "name": "quishield-ai",
+  "version": "1.0.0",
+  "description": "Explainable AI-Based Detection of QR Code Phishing (Quishing) in UPI Payment Systems",
+  "scripts": {
+    "frontend:dev": "cd frontend && npm run dev",
+    "frontend:build": "cd frontend && npm run build",
+    "backend:start": "python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000 --reload",
+    "test": "python -m unittest discover tests"
+  },
+  "keywords": [
+    "quishing",
+    "qr-code",
+    "phishing-detection",
+    "explainable-ai",
+    "shap",
+    "lime",
+    "upi-payments",
+    "pytorch"
+  ],
+  "author": "QUIShield AI Research Initiative",
+  "license": "MIT"
+}
